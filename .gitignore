@@ -1,0 +1,15 @@
+backend/node_modules/
+# Mantenha backend/public/ no git apos rodar deploy_nuvem.ps1 (app web na nuvem)
+frontend/.dart_tool/
+frontend/build/
+frontend/.flutter-plugins-dependencies
+*.log
+.DS_Store
+
+# Segredos — JWT, Groq, Neon (NUNCA commitar nem fazer deploy via Git)
+.env
+.env.*
+!.env.example
+**/.env
+backend/.env
+frontend/.env

@@ -1,0 +1,9 @@
+node_modules/
+
+# Chaves locais (JWT_SECRET, GROQ_API_KEY, DATABASE_URL) — só no Render ou neste arquivo
+.env
+.env.local
+.env.production
+
+*.log
+.DS_Store
